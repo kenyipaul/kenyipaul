@@ -1,78 +1,211 @@
-<!-- Top Banner -->
-<img src="https://kenyi.pntr.dev/banner.png" width="100%" alt="Kenyi Paul Dilla Banner">
 
-<h1 align="center">Kenyi Paul Dilla ⚡</h1>
-
-<p align="center">
-  <b>Software Engineer · Backend Systems · Full-Stack Development</b>
-  <br><br>
-  I build software with an emphasis on system design, performance, and deliberate engineering.
-  From backend infrastructure to polished interfaces, I care about how the pieces fit together,
-  how systems behave under pressure, and how software can solve problems beyond the ordinary.
-  <br><br>
-  <a href="https://kenyi.pntr.dev">Portfolio</a> ·
-  <a href="https://linkedin.com/in/kenyi-paul">LinkedIn</a>
-</p>
-
----
-
-### 🧠 About Me
-
-I'm a software engineering student and developer interested in the engineering beneath the interface: system architecture, concurrency, data flow, performance, and the algorithms that make complex software work.
-
-- ⚙️ **Backend Engineering:** Building APIs and server-side systems with Go, relational databases, caching, and asynchronous workflows.
-- 🏗️ **System Design:** Exploring modular architectures, scalability, observability, and the trade-offs behind engineering decisions.
-- 🎨 **Frontend Engineering:** Building structured, responsive interfaces with TypeScript, React, and Astro, with an emphasis on visual clarity and usability.
-- 🧪 **Beyond CRUD:** Interested in AI-integrated systems, algorithms, simulation, and optimization as ways to tackle problems that ordinary application development doesn't fully address.
-- 🐧 **My Environment:** Linux, terminal-first workflows, and a development setup built around experimentation and iteration.
-- 🎯 **My Approach:** Understand the problem, examine the constraints, choose the right abstractions, and measure what matters.
-
-### 🛠️ Technologies & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,ts,js,react,astro,nodejs,postgres,redis,docker,tailwind,figma,git,linux&perline=7" alt="Technologies and tools" />
-</p>
-
-### 🚀 Selected Projects
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                         KENYI PAUL                              -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <a href="https://github.com/kenyipaul/ultimate_server">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kenyipaul&repo=ultimate_server&theme=tokyonight&hide_border=true" width="48%" alt="Ultimate Server repository" />
-  </a>
-  <a href="https://github.com/kenyipaul/Brevishop">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kenyipaul&repo=Brevishop&theme=tokyonight&hide_border=true" width="48%" alt="Brevishop repository" />
-  </a>
-</div>
 
-<p align="center">
-  More experiments, projects, and source code live in my repositories.
+  <img src="https://kenyi.pntr.dev/banner.png" width="100%" alt="Kenyi Paul">
+
   <br>
-  <a href="https://github.com/kenyipaul?tab=repositories">Explore all repositories →</a>
-</p>
 
-### 📊 GitHub Activity
+  <h1>Kenyi Paul Dilla</h1>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kenyipaul&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenyipaul&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" width="48%" alt="Most used programming languages" />
-</p>
+  <p>
+    <strong>Software Developer</strong>
+    &nbsp;·&nbsp; Backend Engineering
+    &nbsp;·&nbsp; Full-Stack Development
+  </p>
 
-### 📫 Find Me
+  <p>
+    <a href="https://kenyi.pntr.dev">Portfolio</a>
+    &nbsp; / &nbsp;
+    <a href="https://github.com/kenyipaul">GitHub</a>
+    &nbsp; / &nbsp;
+    <a href="https://linkedin.com/in/kenyi-paul">LinkedIn</a>
+  </p>
 
-<p align="left">
-  <a href="https://kenyi.pntr.dev">
-    <img src="https://img.shields.io/badge/Portfolio-6C4CF1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/kenyi-paul">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:kenyipaul69@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+  <img src="https://komarev.com/ghpvc/?username=kenyipaul&style=flat-square&color=7A75D1&label=PROFILE+VIEWS" alt="Profile views">
+
+</div>
 
 ---
 
-<p align="center">
-  <i>Interested in what happens when solid engineering meets difficult problems.</i>
+### `01` / INTRODUCTION
+
+```go
+package main
+
+type Developer struct {
+    Name       string
+    Location   string
+    Focus      []string
+    Philosophy string
+}
+
+var Kenyi = Developer{
+    Name:     "Kenyi Paul Dilla",
+    Location: "Kigali, Rwanda",
+    Focus: []string{
+        "Backend Engineering",
+        "System Design",
+        "Full-Stack Development",
+        "AI-Integrated Systems",
+    },
+    Philosophy: "Understand the problem. Engineer the solution.",
+}
+```
+
+I'm a software engineering student and developer interested in building software that goes beyond simply making things work.
+
+My interests lean toward backend systems, architecture, concurrency, data management, performance, and the engineering decisions that determine how software behaves at scale.
+
+I enjoy exploring different technologies, understanding how they work internally, and finding unconventional ways to approach difficult problems.
+
+### `02` / ENGINEERING INTERESTS
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>⚙️ Backend Engineering</h4>
+      APIs, server-side architecture, database design, caching, concurrency and asynchronous processing.
+    </td>
+    <td width="50%">
+      <h4>🏗️ System Design</h4>
+      Modular architecture, scalability, distributed systems, observability and engineering trade-offs.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>🧩 Full-Stack Development</h4>
+      Building complete applications, from data models and APIs to responsive user interfaces.
+    </td>
+    <td width="50%">
+      <h4>🧠 Applied AI & Algorithms</h4>
+      Exploring AI-integrated applications, optimization, simulation and algorithmic problem-solving.
+    </td>
+  </tr>
+</table>
+
+### `03` / TECHNOLOGY STACK
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,ts,js,html,css" alt="Programming languages">
 </p>
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,astro,tailwind" alt="Frontend technologies">
+</p>
+
+**Backend & Data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres,redis,docker" alt="Backend technologies">
+</p>
+
+**Tools & Environment**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,git,github,figma" alt="Development tools">
+</p>
+
+### `04` / SELECTED WORK
+
+A few projects and engineering experiments from my development journey.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛍️ BreviShop</h3>
+      <p>
+        A multi-vendor marketplace focused on a clean shopping experience, curated products and minimalist design.
+      </p>
+      <sub>TanStack Start · React · NestJS · PostgreSQL · PayPack</sub>
+      <br><br>
+      <a href="https://github.com/kenyipaul/Brevishop">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Ultimate Server</h3>
+      <p>
+        A backend engineering project exploring server-side application development and API infrastructure.
+      </p>
+      <sub>Backend Engineering · Server Development</sub>
+      <br><br>
+      <a href="https://github.com/kenyipaul/ultimate_server">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌍 Galtia Synergytech</h3>
+      <p>
+        A technology company website presenting solutions across renewable energy, smart agriculture and industrial automation.
+      </p>
+      <sub>Web Development · TanStack Start · Tailwind CSS</sub>
+      <br><br>
+      <a href="https://kenyi.pntr.dev">Explore Portfolio →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ Tasty Foods</h3>
+      <p>
+        A restaurant-oriented digital experience covering food discovery, reservations, ordering and delivery.
+      </p>
+      <sub>Web Development · Frontend Engineering</sub>
+      <br><br>
+      <a href="https://kenyi.pntr.dev">Explore Portfolio →</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/kenyipaul?tab=repositories">
+    <strong>Explore all repositories →</strong>
+  </a>
+</p>
+
+### `05` / GITHUB METRICS
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kenyipaul&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenyipaul&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages">
+
+  <br>
+
+  <img width="75%" src="https://streak-stats.demolab.com?user=kenyipaul&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+
+</div>
+
+### `06` / CURRENT DIRECTION
+
+- Deepening my understanding of Go and backend engineering.
+- Exploring system design and the architecture behind scalable applications.
+- Experimenting with AI-integrated software and unconventional algorithms.
+- Building practical projects that challenge my understanding of software engineering.
+
+### `07` / CONNECT
+
+<div align="center">
+
+  <a href="https://kenyi.pntr.dev">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7A75D1?style=for-the-badge&logo=vercel&logoColor=white">
+  </a>
+  <a href="https://github.com/kenyipaul">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://linkedin.com/in/kenyi-paul">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:kenyipaul69@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+
+  <br><br>
+
+  <sub>Built with curiosity. Driven by engineering.</sub>
+
+</div>
