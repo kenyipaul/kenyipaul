@@ -5,7 +5,7 @@
 
 <div align="center">
 
-  <img src="https://kenyi.pntr.dev/banner.png" width="100%" alt="Kenyi Paul">
+  <img src="https://raw.githubusercontent.com/kenyipaul/kenyipaul/refs/heads/main/banner.jpg" width="100%" alt="Kenyi Paul">
 
   <br>
 
